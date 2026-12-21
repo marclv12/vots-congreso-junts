@@ -1,10 +1,10 @@
 {
   "metadata": {
-    "generated_at": "2026-12-18T13:10:47Z",
+    "generated_at": "2026-12-21T15:57:08Z",
     "source": "Congreso de los Diputados · Open Data · Votaciones · XV Legislatura",
     "source_url": "https://www.congreso.es/es/opendata/votaciones",
-    "start": "2026-11-03",
-    "end": "2026-12-18",
+    "start": "2026-11-06",
+    "end": "2026-12-21",
     "note": "Generat automàticament des dels PDF oficials de detall de votació. V7 lleugera: el web publica només vot agregat per partit/grup, amb Grup Mixt separat, i no publica el vot nominal."
   },
   "indexes": {
